@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nad Al Sheba Gardens | Luxury Villas Dubai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #0b0b0b;
+            --accent-gold: #c5a880;
+            --accent-gold-dark: #a3875f;
+            --text-white: #ffffff;
+            --text-gray: #8e8e8e;
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-white);
+            font-family: var(--font-sans);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 50px;
+            position: absolute;
+            width: 100%;
+            z-index: 10;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,0));
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 20px;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+        }
+
+        nav ul { display: flex; list-style: none; gap: 25px; }
+        nav ul li a {
+            font-size: 13px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.7);
+            transition: color 0.3s;
+        }
+        nav ul li a:hover, nav ul li a.active { color: var(--text-white); }
+
+        .phone-contact {
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-gold);
+            transition: color 0.3s;
+        }
+        .phone-contact:hover { color: var(--text-white); }
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            padding: 0 80px;
+            background: linear-gradient(to right, rgba(0,0,0,0.85) 30%, rgba(0,0,0,0.2) 100%), 
+                        url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+
+        .hero-content { max-width: 650px; margin-top: 60px; }
+        .hero-subtitle {
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: 56px;
+            line-height: 1.15;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .hero-title em { font-style: italic; color: var(--accent-gold); font-family: var(--font-serif); }
+
+        .hero-description {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-gray);
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .hero-buttons { display: flex; gap: 20px; }
+
+        .btn {
+            padding: 14px 28px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-filled { background-color: var(--accent-gold); color: #000; border: 1px solid var(--accent-gold); }
+        .btn-filled:hover { background-color: var(--accent-gold-dark); border-color: var(--accent-gold-dark); }
+
+        .btn-outline { background-color: transparent; color: var(--accent-gold); border: 1px solid rgba(197, 168, 128, 0.4); }
+        .btn-outline:hover { border-color: var(--accent-gold); background-color: rgba(197, 168, 128, 0.05); }
+
+        .phases-section { padding: 100px 80px; background-color: #060606; }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 60px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding-bottom: 30px;
+        }
+
+        .section-title-wrapper { max-width: 50%; }
+        .section-subtitle {
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .section-title { font-family: var(--font-serif); font-size: 38px; font-weight: 400; }
+        .section-desc { max-width: 400px; font-size: 13px; line-height: 1.6; color: var(--text-gray); font-weight: 300; }
+
+        .phases-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+        .phase-card {
+            background-color: #0b0b0b;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            padding: 40px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 220px;
+            transition: all 0.3s ease;
+        }
+        .phase-card:hover { border-color: rgba(197, 168, 128, 0.3); background-color: #101010; }
+
+        .card-cluster { font-size: 10px; letter-spacing: 2px; color: var(--accent-gold); text-transform: uppercase; }
+        .card-title { font-family: var(--font-serif); font-size: 32px; font-weight: 400; margin-top: 10px; margin-bottom: auto; }
+        .card-link {
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 20px;
+            font-weight: 500;
+        }
+
+        @media (max-width: 1024px) {
+            .phases-grid { grid-template-columns: repeat(2, 1fr); }
+            header { padding: 20px; }
+            .hero { padding: 0 40px; }
+            .phases-section { padding: 60px 40px; }
+        }
+
+        @media (max-width: 768px) {
+            nav, .phone-contact { display: none; }
+            .hero-title { font-size: 36px; }
+            .section-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+            .section-title-wrapper { max-width: 100%; }
+            .phases-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Nad Al Sheba Gardens</div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#explore-phases">Phase 1</a></li>
+                <li><a href="#explore-phases">Phase 2</a></li>
+                <li><a href="#explore-phases">Phase 3</a></li>
+                <li><a href="#explore-phases">Phase 4</a></li>
+                <li><a href="#explore-phases">Phase 5</a></li>
+                <li><a href="#explore-phases">Phase 6</a></li>
+                <li><a href="#explore-phases">Phase 7</a></li>
+            </ul>
+        </nav>
+        <a href="https://wa.me/971544884819" target="_blank" class="phone-contact">
+            <span>📞</span> +971 54 488 4819
+        </a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Nad Al Sheba Gardens • Dubai</div>
+            <h1 class="hero-title">A private collection of villas — <em>curated</em> for the few.</h1>
+            <p class="hero-description">
+                Live inventory across all seven phases. Presented by Samir Aipov & Team, 
+                Property Network — Dubai’s trusted advisors in luxury real estate.
+            </p>
+            <div class="hero-buttons">
+                <a href="#explore-phases" class="btn btn-filled">View Inventory ➔</a>
+                <a href="https://wa.me/971544884819?text=Hello,%20I%20am%20interested%20in%20Nad%20Al%20Sheba%20Gardens%20villas." target="_blank" class="btn btn-outline">
+                    <span>💬</span> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="explore-phases" class="phases-section">
+        <div class="section-header">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Master Community</span>
+                <h2 class="section-title">Explore by Phase</h2>
+            </div>
+            <p class="section-desc">
+                Seven distinct clusters — each with its own architectural identity, plot sizes and price positioning. Tap a phase to view live inventory.
+            </p>
+        </div>
+
+        <div class="phases-grid">
+            <a href="https://wa.me/971544884819?text=Hello,%20I%20want%20to%20see%20available%20villas%20in%20Phase%201." target="_blank" class="phase-card">
+                <div>
+                    <div class="card-cluster">Cluster</div>
+                    <div class="card-title">Phase 1</div>
+                </div>
+                <div class="card-link">View Villas <span>➔</span></div>
+            </a>
+
+            <a href="https://wa.me/971544884819?text=Hello,%20I%20want%20to%20see%20available%20villas%20in%20Phase%202." target="_blank" class="phase-card">
+                <div>
+                    <div class="card-cluster">Cluster</div>
+                    <div class="card-title">Phase 2</div>
+                </div>
+                <div class="card-link">View Villas <span>➔</span></div>
+            </a>
+
+            <a href="https://wa.me/971544884819?text=Hello,%20I%20want%20to%20see%20available%20villas%20in%20Phase%203." target="_blank" class="phase-card">
+                <div>
+                    <div class="card-cluster">Cluster</div>
+                    <div class="card-title">Phase 3</div>
+                </div>
+                <div class="card-link">View Villas <span>➔</span></div>
+            </a>
+
+            <a href="https://wa.me/971544884819?text=Hello,%20I%20want%20to%20see%20available%20villas%20in%20Phase%204." target="_blank" class="phase-card">
+                <div>
+                    <div class="card-cluster">Cluster</div>
+                    <div class="card-title">Phase 4</div>
+                </div>
+                <div class="card-link">View Villas <span>➔</span></div>
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
